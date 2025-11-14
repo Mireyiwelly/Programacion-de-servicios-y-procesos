@@ -1,0 +1,43 @@
+.root{
+    -fx-background-color: lightblue;
+    -fx-font-family: "Times New Roman";
+}
+/* Botones */
+.button{
+    -fx-background-color: black;
+    -fx-text-fill: white;
+    -fx-background-radius:8;
+    -fx-border-radius:8;
+}
+.button:hover {
+    -fx-background-color: linear-gradient(to bottom, #3399ff, #005fb8);
+}
+
+.button:pressed {
+    -fx-background-color: #004c99;
+}
+/* Etiquetas */
+.label{
+    -fx-font-weight: bold;
+    -fx-font-size: 10pt;
+    -fx-text-fill: #1a1a1a;
+}
+/* Campos de texto del usuario */
+.text-field {
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+    -fx-border-color: #0078D7;
+    -fx-border-width: 1;
+    -fx-background-color: white;
+}
+
+.text-field:focused {
+    -fx-border-color: #0053a0;
+    -fx-background-color: #eef6ff;
+}
+
+
+
+
+
+

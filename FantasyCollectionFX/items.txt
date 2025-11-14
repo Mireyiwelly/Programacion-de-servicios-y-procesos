@@ -1,0 +1,8 @@
+SWORD-DRG001;Sword of the Dragon;Weapon;Legendary;2023-09-15
+POTN-HEAL100;Healing Potion;Potion;Common;2024-03-01
+ARMOR-DARK777;Dark Knight Armor;Armor;Epic;2022-11-12
+ART-ORB042;Ancient Orb;Artifact;Rare;2021-06-05
+WPN-ELF245;Elven Bow;Weapon;Rare;2024-02-18
+ARM-LGT001;Light Shield;Armor;Common;2023-10-10
+POTN-MANA050;Mana Potion;Potion;Common;2025-08-21
+ART-STAR999;Star Relic;Artifact;Legendary;2025-01-01
